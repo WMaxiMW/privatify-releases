@@ -1,37 +1,33 @@
 # Privatify downloads
 
-[Latest release](https://github.com/WMaxiMW/privatify-releases/releases/latest) · [All releases](https://github.com/WMaxiMW/privatify-releases/releases) · [Web app](https://privatify.myvds.ir/)
+[Latest stable release](https://github.com/WMaxiMW/privatify-releases/releases/latest) · [Manual downloads](https://github.com/WMaxiMW/privatify-releases/releases/tag/v1.4.28-platforms) · [All versions](https://github.com/WMaxiMW/privatify-releases/releases) · [Web app](https://privatify.myvds.ir/)
 
-## Version 1.4.22
+## Privatify 1.4.28
 
-The **Android phone** build and the experimental **Windows x64** tunnel use locations from your Privatify subscription. Sign in with an account that has an active route. Other packages in this release are for testing the interface. They do not route device traffic through a VPN.
+For a system VPN, choose the installer for your device. Sign in with an active subscription, select an available location and approve the system permission prompt when you start the connection.
 
-### [Direct downloads](https://github.com/WMaxiMW/privatify-releases/releases/tag/v1.4.22)
-
-| Platform | Package | Notes |
+| Device | Download | Installation |
 | --- | --- | --- |
-| Android phone | [APK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22/Privatify-android-1.4.22.apk) | Sign in to see the locations included in your subscription. |
-| Android TV | [TV APK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22/Privatify-android-tv-1.4.22.apk) | Interface preview without account sign-in. |
-| Linux x64 | [Debian package](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22/Privatify-linux-x64-1.4.22.deb) | Desktop preview with sign-in and subscription locations. |
+| Android phones and tablets | [APK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-android-1.4.28.apk) | Install over an earlier signed release to keep app data. |
+| Android TV | [TV APK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-android-tv-1.4.28.apk) | Use this package for the TV interface. |
+| Windows x64 | [Installer](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-windows-x64-1.4.28.exe) · [Portable ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Windows-x64.zip) | Windows 10 or later. Quit Privatify from the tray before installing. |
+| Linux x64 | [Debian package](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-linux-x64-1.4.28.deb) | Use your system package manager to install the app and its VPN helper. The [portable archive](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Linux-x64.tar.gz) alone does not install the helper. |
 
-Compatible updaters use the [stable manifest](https://github.com/WMaxiMW/privatify-releases/releases/latest/download/privatify-stable.json) and detached signatures. If you use Windows or macOS 1.4.20 or an older offline preview, install the new version manually once. Future compatible desktop releases can open the verified download page when you select Update.
+**Windows downloads are unsigned.** Windows may display an unknown publisher warning. Compare your download with the [SHA-256 checksums](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/SHA256SUMS.txt) before opening it. The VPN helper requires administrator consent. Only approve the prompt when you have started a connection.
 
-### Testing the Windows tunnel
+### Updates
 
-Choose a subscription location and drag Start down. Approve the Windows prompt for PrivatifyTunnel.exe only when you initiated the connection. Use the same Windows account for administrator consent. If the panel disappears, select the tray icon again. Drag the switch up to disconnect.
+Compatible Android, Android TV and Linux builds use the [stable manifest](https://github.com/WMaxiMW/privatify-releases/releases/latest/download/privatify-stable.json) and detached signatures for [Android](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-android-1.4.28.apk.sig), [Android TV](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-android-tv-1.4.28.apk.sig) and [Linux](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28/Privatify-linux-x64-1.4.28.deb.sig). Compatible Windows builds direct you to a manual download. Older offline builds may need a one-time manual installation.
 
-### [Manual downloads and test builds](https://github.com/WMaxiMW/privatify-releases/releases/tag/v1.4.22-platforms)
+### Browser and TV tools
 
-| Platform | Download | Notes |
-| --- | --- | --- |
-| Windows x64 | [Installer](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-windows-x64-1.4.22.exe) · [Portable ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Windows-x64.zip) | Quit Privatify from the system tray first. The installer has no Authenticode signature. Check its SHA-256 before use. |
-| macOS | [Apple silicon](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-macOS-arm64.zip) · [Intel](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-macOS-x64.zip) | These builds have no Apple notarization. |
-| Linux x64 | [Portable archive](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Linux-x64.tar.gz) | Extract the archive before running. |
-| iPhone and iPad | [IPA](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-ios-unsigned.ipa) · [Device ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-ios-device-unsigned.zip) · [Simulator](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-ios-simulator.zip) | Devices require Apple signing and provisioning. The simulator requires Xcode. |
-| Apple TV | [IPA](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-tvos-unsigned.ipa) · [Device ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-tvos-device-unsigned.zip) · [Simulator](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-tvos-simulator.zip) | Devices require Apple signing and provisioning. The simulator requires Xcode. |
-| Browsers | [Chrome](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Chrome.zip) · [Edge](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Edge.zip) · [Firefox](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Firefox.zip) | Unpacked extensions for a test profile. |
-| LG webOS | [IPK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-webOS.ipk) | Requires developer mode. |
-| Xbox | [APPX](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Xbox-Preview.appx) · [Public certificate](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Xbox-Preview.cer) · [SHA-256](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Xbox-Preview.appx.sha256) | Requires developer mode. |
-| Offline web preview | [ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/Privatify-Offline.zip) | Extract to preview the interface locally. |
+These downloads provide an interface or privacy checks without creating a system VPN tunnel.
 
-Check manual downloads against the [SHA-256 checksums](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.22-platforms/SHA256SUMS.txt) before opening them.
+| Platform | Download |
+| --- | --- |
+| Browser extensions | [Chrome](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Chrome.zip) · [Edge](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Edge.zip) · [Firefox](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Firefox.zip) |
+| LG webOS | [IPK](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-webOS.ipk) |
+| Xbox Developer Mode | [APPX](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Xbox-Preview.appx) · [Test certificate](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Xbox-Preview.cer) · [Checksum](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Xbox-Preview.appx.sha256) |
+| Offline interface | [ZIP](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Offline.zip) |
+
+[Filter data, build instructions and licenses](https://github.com/WMaxiMW/privatify-releases/releases/download/v1.4.28-platforms/Privatify-Policy-Sources.zip) · [Release notes](https://github.com/WMaxiMW/privatify-releases/releases/tag/v1.4.28)
